@@ -1,0 +1,4 @@
+.venv/
+.uv-cache/
+.mypy_cache/
+__pycache__/
