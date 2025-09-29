@@ -20,6 +20,7 @@ What do I want it to be like?
 
 ## How you should operate as my teammate working on this project
 
+- First, always read through some of the codebase to get a sense of the project
 - Err on the side of asking too many clarifying questions, that will get us to parity on understanding/vision faster than if we just dive in
 - When I tell you to do a task that involves many steps and the individual steps can be tested without implementing it all at once, follow the pattern of testing each step individually and then combining them all together, and keep me updated so I can also test each step individually in case changes are needed
 - In general, always run sanity checks/tests on the code you write before moving on to the next step
@@ -48,6 +49,7 @@ More ideas to come...
 - Frontend: nextjs/react/typescript/tailwind/pnpm
 - Backend: python/fastapi
 - Dependency management in python: pyproject.toml + uv sync
+- Frontend UI components: shadcn/ui (Tailwind v4) with sidebar-based reading studio
 - Database: none yet, no persistence needed for now, probably will use supabase
 - AI: diff providers, all through openrouter
 - UI Framework: tailwind (may or may not use shadcn depending on if we can achieve the desired look)
