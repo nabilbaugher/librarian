@@ -13,8 +13,13 @@ uv sync
 ## Run
 
 ```bash
+export UNSTRUCTURED_API_KEY=your-key-here
 uv run uvicorn app.main:app --reload
 ```
+
+The API pulls structured elements from the Unstructured partition API. Ensure
+`UNSTRUCTURED_API_KEY` (and optionally `UNSTRUCTURED_API_URL`) are exported
+before running the service.
 
 The API exposes:
 
